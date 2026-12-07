@@ -300,66 +300,6 @@
           "alt": "35mm"
         },
         {
-          "src": "./image/35mm/Kyoto-Feb26/05.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/06.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/07.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/08.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/09.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/10.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/11.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/12.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/13.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/14.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/15.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/Kyoto-Feb26/16.webp",
-          "info": "Kyoto, Osaka & Nara, Feb. 2026",
-          "alt": "35mm"
-        },
-        {
           "src": "./image/35mm/SG-July26/01.webp",
           "info": "Singapore, July. 2026",
           "alt": "35mm"
@@ -530,6 +470,16 @@
           "alt": "35mm"
         },
         {
+          "src": "./image/35mm/SH-Sep26/01.webp",
+          "info": "Shanghai, September. 2026",
+          "alt": "35mm"
+        },
+        {
+          "src": "./image/35mm/SH-Sep26/02.webp",
+          "info": "Shanghai, September. 2026",
+          "alt": "35mm"
+        },
+        {
           "src": "./image/35mm/SH-Sep26/03.webp",
           "info": "Shanghai, September. 2026",
           "alt": "35mm"
@@ -545,42 +495,32 @@
           "alt": "35mm"
         },
         {
+          "src": "./image/35mm/SH-Sep26/06.webp",
+          "info": "Shanghai, September. 2026",
+          "alt": "35mm"
+        },
+        {
           "src": "./image/35mm/SH-Sep26/07.webp",
           "info": "Shanghai, September. 2026",
           "alt": "35mm"
         },
         {
-          "src": "./image/35mm/SH-Sep26/28.webp",
+          "src": "./image/35mm/SH-Sep26/08.webp",
           "info": "Shanghai, September. 2026",
           "alt": "35mm"
         },
         {
-          "src": "./image/35mm/SH-Sep26/44.webp",
+          "src": "./image/35mm/SH-Sep26/09.webp",
           "info": "Shanghai, September. 2026",
           "alt": "35mm"
         },
         {
-          "src": "./image/35mm/SH-Sep26/46.webp",
+          "src": "./image/35mm/SH-Sep26/10.webp",
           "info": "Shanghai, September. 2026",
           "alt": "35mm"
         },
         {
-          "src": "./image/35mm/SH-Sep26/48.webp",
-          "info": "Shanghai, September. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/SH-Sep26/50.webp",
-          "info": "Shanghai, September. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/SH-Sep26/57.webp",
-          "info": "Shanghai, September. 2026",
-          "alt": "35mm"
-        },
-        {
-          "src": "./image/35mm/SH-Sep26/58.webp",
+          "src": "./image/35mm/SH-Sep26/11.webp",
           "info": "Shanghai, September. 2026",
           "alt": "35mm"
         }
